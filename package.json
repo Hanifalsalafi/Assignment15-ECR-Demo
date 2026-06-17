@@ -1,0 +1,12 @@
+{
+  "name": "ecs-demo",
+  "version": "1.0.0",
+  "description": "AWS ECS Fargate Demo",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  }
+}
